@@ -1,9 +1,9 @@
 === YITH Frequently Bought Together for WooCommerce ===
 Contributors: yithemes
 Tags: yith, frequently bought together, bought together, bundles, frequently bought products
-Requires at least: 6.9
-Tested up to: 7.1
-Stable tag: 1.63.0
+Requires at least: 7.0
+Tested up to: 7.2
+Stable tag: 1.64.0
 Requires PHP: 8.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -63,6 +63,12 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 3. The plugin tab in edit product
 
 == Changelog ==
+
+= 1.64.0 = Released on 03 December 2026
+
+* New: support for WordPress 7.2
+* New: support for WooCommerce 11.4
+* Update: YITH plugin framework
 
 = 1.63.0 = Released on 03 November 2026
 
